@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill manager",
+    "description": "Choose which skills appear in the / menu and which ones the model may load on its own."
+  }
+}

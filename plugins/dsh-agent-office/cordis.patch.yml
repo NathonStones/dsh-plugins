@@ -1,0 +1,3 @@
+- insert:
+    - id: agent-office
+      name: '@local/dsh-agent-office'

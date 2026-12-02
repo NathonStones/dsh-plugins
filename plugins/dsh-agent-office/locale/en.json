@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Agent office",
+    "description": "Live view of agent activity: see what the agent is doing in real time, from tool calls to working status."
+  }
+}
