@@ -30,7 +30,7 @@
 
 > 这里原本放了一张真实面板的截图，发布前删掉了——截图里能看清作者工作区的目录结构和一批未发布稿件的文件名。代码和界面本身没什么可藏的，但工作区文件列表属于另一个人的私事。
 
-细节、限制与可改点见 [`plugins/dsh-files/index.js`](../plugins/dsh-files/index.js) 开头的注释块（它逐条列了注册的路由和围栏规则），行为断言见 [`test/real-seam.mjs`](../plugins/dsh-files/test/real-seam.mjs)。
+细节、限制与可改点见 [`plugins/dsh-files/README.md`](../plugins/dsh-files/README.md)；路由与围栏规则的源码级说明在 [`index.js`](../plugins/dsh-files/index.js) 开头的注释块，行为断言见 [`test/real-seam.mjs`](../plugins/dsh-files/test/real-seam.mjs)。
 
 ## ② 服务端文件选择
 
@@ -50,7 +50,7 @@
 
 ![设备接入页](img/01-persistent-auth-entry.png)
 
-机制、配置项与安全边界见 [`plugins/dsh-persistent-auth/index.js`](../plugins/dsh-persistent-auth/index.js) 开头的注释块；31 条自测在 [`selftest.mjs`](../plugins/dsh-persistent-auth/selftest.mjs)。
+机制、配置项与安全边界见 [`plugins/dsh-persistent-auth/README.md`](../plugins/dsh-persistent-auth/README.md)；31 条自测在 [`selftest.mjs`](../plugins/dsh-persistent-auth/selftest.mjs)。
 
 ---
 
@@ -147,7 +147,7 @@ dsh-plugins/
    └─ dsh-skill-manager/         index.js · client.js · icon.svg · locale/ · package.json
 ```
 
-注意只有 `dsh-agent-office` 带 `README.md`，另外三个的说明写在各自 `index.js` 的头部注释里——那里的信息更准，因为它就是代码作者同步维护的。
+四个插件里三个带 `README.md`（`dsh-files`、`dsh-persistent-auth`、`dsh-agent-office`），`dsh-skill-manager` 没有——它的说明在 `index.js` 头部注释里。
 
 ## 来源与再打包
 
